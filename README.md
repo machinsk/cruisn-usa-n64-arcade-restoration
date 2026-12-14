@@ -3,7 +3,12 @@
 Tools that build a patch for the Nintendo 64 version of *Cruis'n USA* which puts back content the home
 version removed or toned down from the 1994 arcade game.
 
-**This repository contains no game data.** It has no ROMs, no patch files and no artwork. The patch is
+![The Cruise the USA ending: arcade on the left, Nintendo 64 with this patch on the right](docs/ending-comparison.png)
+
+*The Cruise the USA ending. Left: the arcade game. Right: the Nintendo 64 version with this patch.*
+
+**This repository contains no game data.** It has no ROMs, no patch files and no extracted artwork; the
+only image is the comparison screenshot above. The patch is
 built on your own machine from two things you must supply yourself: your own dump of the N64 cartridge
 and your own dump of the arcade board. The reason is simple: the restored graphics are the arcade
 game's artwork, so a ready-made patch would be redistributing it.
