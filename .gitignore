@@ -1,0 +1,22 @@
+# No game data in this repository: ROMs, memory dumps, built patches and rendered art all stay local.
+roms/
+patch/
+out/*
+!out/trophy_reg.json
+mame/roms/
+mame/dump/
+mame/snap/
+mame/nvram*/
+mame/cfg/
+emu/*.z64
+emu/*.png
+emu/*.ram
+emu/shots/
+emu/old/
+emu/cfg*/
+emu/data/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+mame/ph/
